@@ -12,6 +12,10 @@ public class VarArgs {
     //  Returns the sum of all provided numbers.
     //  If no arguments are provided, return 0.
     //  Hint: use a for-each loop to iterate over 'numbers'.
+    public int sum (int...numbers){
+
+        return 0;
+    }
 
 
     // TODO: 2 - Create a method: String concatenate(String... strings)
