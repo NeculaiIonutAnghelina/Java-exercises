@@ -38,9 +38,23 @@ public class VarArgs {
     //  Returns the largest value among the arguments.
     //  If no arguments are provided, throw an IllegalArgumentException
     //  with the message "At least one number required".
-//    public int findMax(int... numbers){
-//       // return IllegalArgumentException;
-//    }
+    public int findMax(int... numbers){
+
+        if (numbers.length == 0){
+            throw  new IllegalArgumentException("At least one number required");
+
+        }
+        int  max = numbers[0];
+        for(int number: numbers){
+            if (max < number){
+                max=number;
+            }
+
+        }
+
+        return max;
+
+    }
 
 
     // TODO: 4 - Create a method: void printAll(Object... items)
@@ -81,6 +95,7 @@ public class VarArgs {
 
         System.out.println("\n=== Find Max ===");
         // Print: findMax(3, 7, 2, 9, 1)
+        System.out.println(va.findMax(3,7,9,1));
 
         System.out.println("\n=== Print All ===");
         // Call: printAll("Hello", 42, true, 3.14)
