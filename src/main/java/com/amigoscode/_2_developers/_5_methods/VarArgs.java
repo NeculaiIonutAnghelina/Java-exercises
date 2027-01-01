@@ -1,4 +1,5 @@
 package com.amigoscode._2_developers._5_methods;
+import java.util.Arrays;
 
 /**
  * Variable Arguments (Varargs) Exercises
@@ -66,10 +67,33 @@ public class VarArgs {
 
     public void printAll(Object... items){
         for (int i = 0; i < items.length; i++) {
+            System.out.println("["+i+"] "+ items[i]);
+
+
+        }}
+
+        // TODO: 6 - Create a method: String format(String prefix, int... numbers)
+        //  The first parameter is a regular String, followed by varargs.
+        //  Returns the prefix followed by the numbers in brackets.
+        //  Example: format("Values", 1, 2, 3) returns "Values: [1, 2, 3]"
+        //  Hint: varargs must be the LAST parameter in the method signature.
+        //  Then call the method and print the result here.
+
+        public  String format(String prefix, int... numbers){
+
+
+
+
+
+        return prefix + " : "+ Arrays.toString(numbers);
+
+
 
 
         }
-    }
+
+
+
 
 
     public static void main(String[] args) {
@@ -99,6 +123,8 @@ public class VarArgs {
 
         System.out.println("\n=== Print All ===");
         // Call: printAll("Hello", 42, true, 3.14)
+        va.printAll("Hello", 42, true, 3.14);
+
 
         System.out.println("\n=== Mixed Params ===");
         // TODO: 6 - Create a method: String format(String prefix, int... numbers)
@@ -107,6 +133,8 @@ public class VarArgs {
         //  Example: format("Values", 1, 2, 3) returns "Values: [1, 2, 3]"
         //  Hint: varargs must be the LAST parameter in the method signature.
         //  Then call the method and print the result here.
+        System.out.println(va.format("Value", 1,2,3).toString());
 
-    }
-}
+
+    }}
+
